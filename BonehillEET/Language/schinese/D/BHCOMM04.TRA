@@ -3,7 +3,7 @@
 @1    = ~一个渔夫告诉我兽人们洗劫了绞杀之地的一个村庄。看起来他们与休憩浅滩有着同样的麻烦。~
 @2    = ~我听说有些船被什么有鳞的东西袭击了。损失了一些船员。~
 // Shall remain identical to @883 in baf.tra, otherwise there will be a journal issue
-@3    = ~一个渔夫告诉我，有些什么“有鳞”的东西袭击了一条船，并杀死了几个渔夫。工作的平衡？~
+@3    = ~一个渔夫告诉我，有些什么“有鳞”的东西袭击了一条船，并杀死了几个渔夫。是自然平衡在发挥作用吗？~
 @4    = ~我听有个守卫说领主并不在乎我们，他也不会阻止兽人的袭击。~
 // Shall remain identical to @881 in baf.tra, otherwise there will be a journal issue
 @5    = ~一个男人声称伦多岛的领主不会阻止兽人洗劫绞杀之地。这是好事还是坏事？~
