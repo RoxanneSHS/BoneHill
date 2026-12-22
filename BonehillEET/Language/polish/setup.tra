@@ -1,0 +1,660 @@
+@0 = ~The Secret of Bone Hill mod do EET~
+@1 = ~Kopiowanie plików graficznych~
+@2 = ~Kopiowanie plików muzycznych~
+@3 = ~Instalowanie nowych przedmiotów~
+@4 = ~Wyrzutnia g³azów jest ju¿ zainstalowana~
+@5 = ~Wyrzutnia g³azów nie zosta³a zainstalowana~
+
+@6 = ~G³az~
+@7 = ~Jest to ten rodzaj kamienia, którym w nieszczêœników ciskaj¹ olbrzymy. Zadaje wielkie obra¿enia oraz wywo³uje u ofiary stan nieprzytomnoœci. Postaæ o sile olbrzyma równie¿ potrafi korzystaæ z tego g³azu...
+
+W³aœciwoœci ³adunków:
+– Ofiara musi wykonaæ rzut obronny przeciw zioniêciom z modyfikatorem -4, w przeciwnym razie zostanie pozbawiona przytomnoœci na jedn¹ rundê i og³uszona na nastêpn¹
+Obra¿enia: 3k6
+Zasiêg: 80 metrów
+
+Wymagania:
+– Si³a: 19~
+@8 = ~Amulet ognistych kul~
+@9 = ~Amulety ognistych kul to amulety z ma³¹ kulk¹, która po wyrzuceniu zmienia siê olbrzymi¹ ognist¹ kulê, która opada na wybrany obszar (w odleg³oœci nie wiêkszej ni¿ 36 metrów) i eksploduje tak, jak ma to miejsce w przypadku czaru Ognista kula. P³omienie zadaj¹ 6k6 obra¿eñ, ale wszystkie wylosowane 1 s¹ traktowane jak 2. Ofiary mog¹ wykonaæ rzut obronny przeciw ró¿d¿kom, aby otrzymaæ tylko po³owê obra¿eñ. Gdy wszystkie ³adunki zostan¹ zu¿yte, amulet ulega zniszczeniu.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków: 
+– Ognista kula
+Obra¿enia: 6k6 (po³owa po rzucie obronnym przeciw ró¿d¿kom)
+Zasiêg: 30 metrów
+Obszar dzia³ania: w promieniu 9 metrów~
+@10 = ~Pierœcieñ barda~
+@11 = ~Mimo i¿ niewiele wiadomo o historii tego pierœcienia, niektórzy wierz¹, ¿e powsta³ oko³o dwieœcie lat temu.
+
+Pierœcieñ posiada pojedynczy, lekko ¿arz¹cy siê kamieñ. Mimo ¿e pierœcieñ jest zimny w dotyku, ten ch³ód jest bardzo przyjemny.
+
+PARAMETRY:
+
+Specjalne:
+– Pozwala zapamiêtaæ po jednym dodatkowym zaklêciu maga z poziomów 1, 3 i 5.
+
+Waga: 0~
+@12 = ~Róg~
+@13 = ~Br¹zowy róg Walhalli~
+@14 = ~Jest to ma³y róg. Rogi tego typu wykonane z koœci b¹dŸ metalu, mog¹ wydawaæ wszelkiego rodzaju dŸwiêki.~
+@15 = ~W komnatach Walhalli spoczywaj¹ najmê¿niejsi wojownicy. Ich s³u¿ba na wojnie w trakcie ¿ycia sprawi³a, ¿e po œmierci dostali siê na honorowe pozycje. Jako czêœæ swej s³u¿by musz¹ oni udaæ siê na us³ugi ka¿dego, kto zadmie w róg Walhalli. Róg ten przyzwie berserkera poziomu od czwartego do siódmego, który przez jedn¹ turê bêdzie walczy³ w obronie wzywaj¹cego. Mo¿na go u¿yæ raz dziennie.
+
+Ten osobliwy róg jest powyginany i powykrzywiany wskutek nieodpowiedniego b¹dŸ nadmiernego u¿ywania.~
+@16 = ~Czarna per³a~
+@17 = ~Jest to brakuj¹ca per³a, o której kradzie¿ oskar¿y³ ciê Gelpas. Powinna zostaæ zwrócona Welcarowi, stra¿nikowi znajduj¹cemu siê przy magazynach.~
+@18 = ~Kij~
+@19 = ~Kostur b³êkitnego smoka~
+@20 = ~Kij to najprostsza i najzwyklejsza z broni drzewcowych. D³ugoœæ ¿erdzi wynosi od metra osiemdziesiêciu do prawie trzech metrów. Wysokiej jakoœci kije wykonane s¹ z twardego dêbu i obijane metalem na obu koñcach. Do w³adania nim niezbêdne jest u¿ywanie obu r¹k.
+
+PARAMETRY:
+
+Obra¿enia: 1k6
+Typ obra¿eñ: obuchowe
+OpóŸnienie: 4
+Rodzaj bieg³oœci: kij
+Typ broni: 2-rêczna
+
+Wymagania:
+– Si³a: 5
+
+Waga: 4~
+@21 = ~Ta d³uga czarnodêbowa laska posiada na koñcu ogromny, niebieski kryszta³ w kszta³cie g³owy niebieskiego smoka, który emanuje elektrycznoœci¹. Tego typu laski s¹ robione dla cz³onków Kultu smoka. Tylko jeŸdŸcy smoków s¹ upowa¿nieni do w³adania nimi. Z tego powodu cz³onkowie kultu mog¹ ¿ywo zainteresowaæ siê faktem, ¿e znajdujesz siê w posiadaniu tej laski.
+
+Smocze laski posiadaj¹ specjalne w³aœciwoœci podobne do mocy smoków lub drakoliszy, z którymi by³ zwi¹zany jeŸdziec.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków:
+– B³yskawica, dwa razy dziennie
+Obra¿enia: 6k6 (po³owa po rzucie obronnym przeciw ró¿d¿kom)
+
+– Wy³adowanie ³añcuchowe, raz dziennie
+
+Specjalne:
+– Ochrona przed elektrycznoœci¹: 50%
+– 50% szans na zadanie dodatkowych 1k8 obra¿eñ od elektrycznoœci przy trafieniu
+
+Obra¿enia: 1k6 +3
+TraK0: +3
+Typ obra¿eñ: obuchowe
+OpóŸnienie: 2
+Rodzaj bieg³oœci: kij
+Typ broni: 2-rêczna
+
+Wymagania:
+– Si³a: 5
+
+Waga: 7~
+@22 = ~P³aszcz zabójcy~
+@23 = ~Zdolnoœci nadane temu potê¿nemu, magicznemu p³aszczowi potwierdzaj¹ przekonanie, ¿e obrona mo¿e przybieraæ ró¿ne formy – zarówno mo¿liwoœæ ukrycia siê, jak i pomoc w skutecznym ataku z zaskoczenia.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków:
+– Ulepszone przyœpieszenie ruchów, raz dziennie
+– Ulepszona niewidzialnoœæ, trzy razy dziennie
+
+Specjalne:
+– Klasa Pancerza: +2
+– Rzuty obronne: +2
+
+Waga: 3~
+@24 = ~Maczuga~
+@25 = ~Pomocnik zabójcy +2~
+@26 = ~Maczuga +2, „Pomocnik zabójcy”
+
+Nale¿a³a niegdyœ do Tellisha, z³ego z³odzieja/kap³ana, przywódcy jednej z najpotê¿niejszych gildii dzisiejszych czasów. Posiada mo¿liwoœæ obezw³adnienia ka¿dego cz³owieka, krasnoluda, gnoma i nizio³ka poprzez gwa³towne uœpienie. Jedynie elfy s¹ odporne na jej dzia³anie. Wykonywana specjalnie dla zabójców broñ ta zwiêksza o 50% zdolnoœæ sztyletowania. Mimo i¿ technicznie jest morgenszternem, nadaje siê do u¿ytku przez z³odziei jak ka¿da inna maczuga.
+
+PARAMETRY:
+
+Specjalne:
+– Ka¿dy trafiony cz³owiek lub pó³cz³owiek, wyj¹wszy pó³elfa, musi wykonaæ rzut obronny przeciw truciŸnie albo zaœnie na 3 rundy
+– Modyfikator ciosu w plecy: +1
+
+Obra¿enia: 2k4 +2
+TraK0: +2
+Rodzaj obra¿eñ: obuchowe
+OpóŸnienie: 3
+Rodzaj bieg³oœci: maczuga
+Typ broni: 1-rêczna
+
+Wymagania:
+– Si³a: 5
+
+Waga: 4~
+@27 = ~Lutnia~
+@28 = ~Lutnia Fabia~
+@29 = ~Muzyczna lutnia.~
+@30 = ~Fabio twierdzi, ¿e ta s³ynna lutnia u¿ywana by³a przez Pellona Kaya, który podczas licznych podró¿y po œwiecie modyfikowa³ jej specjalne zdolnoœci.
+
+Sk¹d Fabio posiada tê lutniê, pozostaje tajemnic¹, poniewa¿ on sam niechêtnie wypowiada siê na ten temat.
+
+W³aœciwoœci ³adunków:
+– Okropne zauroczenie, raz dziennie
+
+– Zamêt, trzy razy dziennie
+Specjalne: dzia³a wszystkie istoty w zasiêgu (udany rzut obronny przeciw czarom neguje) prócz barda i jego towarzyszy~
+@31 = ~Miecz d³ugi~
+@32 = ~P³omienny miecz +2~
+@33 = ~Miecze te nazywa siê zwykle mieczami obusiecznymi, wojennymi lub wojskowymi. W wielu wypadkach miecz d³ugi posiada jedn¹ krawêdŸ tn¹c¹. Nie istnieje jedna wersja miecza d³ugiego, jego konstrukcja i d³ugoœæ mog¹ siê bowiem ró¿niæ w zale¿noœci od kultury, a nawet w obrêbie tej samej spo³ecznoœci, jeœli weŸmie siê pod uwagê ró¿ne epoki. Jedn¹ z najbardziej charakterystycznych cech mieczy d³ugich jest ich d³ugoœæ, która waha siê od dziewiêædziesiêciu do stu dwudziestu centymetrów. W tym ostatnim przypadku samo ostrze mo¿e mierzyæ nawet do stu centymetrów. Wiêkszoœæ mieczy d³ugich jest obusiecznych i ma ostre zakoñczenie. Pomimo posiadania sztychu, miecz d³ugi przeznaczony jest do ciêcia, a nie do wyprowadzania pchniêæ.
+
+PARAMETRY:
+
+Obra¿enia: 1k8
+Typ obra¿eñ: sieczne
+OpóŸnienie: 5
+Rodzaj bieg³oœci: miecz d³ugi
+Typ broni: 1-rêczna
+
+Wymagania:
+– Si³a: 6
+
+Waga: 4~
+@34 = ~Ostrze to p³onie magicznym p³omieniem. Za ka¿dym razem, gdy dochodzi do trafienia, wypuszczona zostaje ognista smuga. Na rêkojeœci zosta³ wyryty napis „Meta Infernum”, który sprawia jednak wra¿enie nieco wyblak³ego i mog³o go pierwotnie nie byæ na mieczu.
+
+Wydaje siê, ¿e zosta³ w nim uwiêziony ¿ywio³ak ognia lub podobna istota. Jego z³a natura mo¿e z ³atwoœci¹ zaw³adn¹æ s³ab¹ osobowoœci¹. Jednak¿e uwiêziony stwór wydaje siê œci¹gaæ ogieñ blisko ostrza, co mo¿e zapewniæ ochronê posiadaczowi.
+
+PARAMETRY:
+
+Specjalne:
+– Odpornoœæ na ogieñ: +50%
+
+Obra¿enia: 1k8 +2, +3 obra¿enia od ognia
+TraK0: +2
+Typ obra¿eñ: sieczne
+OpóŸnienie: 5
+Rodzaj bieg³oœci: miecz d³ugi
+Typ broni: 1-rêczna
+
+Wymagania:
+– Si³a: 6
+
+Waga: 4~
+@35 = ~D³oñ Chwa³y~
+@36 = ~To jest ususzona rêka. Posiada po jednej czerwonej œwiecy przyczepionej do ka¿dego palca...~
+@37 = ~Ten przera¿aj¹cy przedmiot jest odciêt¹ d³oni¹ mê¿czyzny z czerwonymi œwiecami doczepionymi do ka¿dego palca. By³a to niegdyœ d³oñ rabusia, lecz teraz jest potê¿nym magicznym przedmiotem.
+
+W³aœciwoœci ³adunków:
+– Otwarcie
+– Unieruchomienie osoby~
+@38 = ~Kawa³ek papieru~
+@39 = ~Ten kawa³ek papieru zawiera ma³y, czytelny napis po lewej stronie. Jest pokryty popio³em, brudem i wygl¹da na to, ¿e tak¿e krwi¹. Fragment jaki udaje ci siê przeczytaæ:
+
+...cierpliwie czekaj na przybycie D³oni Chwa³y.. .b... nie osi¹gniemy ... pod naszym w³adaniem...~
+@40 = ~Kawa³ek notatki~
+@41 = ~Ten zabrudzony i zaplamiony skrawek papieru pokryty jest dziwnymi znakami. Baczniej siê przygl¹daj¹c, mo¿esz dostrzec, ¿e wygl¹daj¹ jak figury ró¿nych kszta³tów tworz¹ce wzór.~
+@42 = ~Dziennik~
+@43 = ~Wiêkszoœæ z tych rozlatuj¹cych siê stronic jest nieczytelna.
+
+...przeklêta kl¹twa! ... nieumarli... co czyniæ? ... zwój przywrócenia...
+
+Tylko koñcówka zawiera w miarê znacz¹ce informacje:
+
+Nie mam na czym pisaæ, moje cia³o ju¿ prawie zgni³o. Dowiedzia³em siê od innych, ¿e ten, kto mnie tu uwiêzi³, ju¿ nie ¿yje. Jego z³o pozwoli³o mu zmieniæ siê w upiora, a zatem bêdzie nawiedza³ to miejsce i dopuszcza³ siê strasznego œwiêtokradztwa.
+
+Czy moje cierpienie siê kiedyœ skoñczy? Chcê, by moja dusza wyzwoli³a siê z cia³a, by do³¹czyæ do chwa³y Amaunatora.
+
+Znalaz³em kilka zwojów przywrócenia, mo¿e jeden zadzia³a. Ale ktoœ inny musi rzuciæ czar!~
+@44 = ~Klucz~
+@45 = ~Skomplikowany klucz z zimnego ¿elaza.
+
+PARAMETRY:
+
+Waga: 0~
+@46 = ~Wiadomoœæ Martina~
+@47 = ~To jest wiadomoœæ Martina do Almaxa. Przegl¹daj¹c j¹, znajdujesz listê wyposa¿enia potrzebnego Martinowi do ukoñczenia budowy gaju druidów.~
+@48 = ~He³m~
+@49 = ~He³m ochrony umys³u~
+@50 = ~Ten rodzaj otwartego he³mu, wykonywany z metalu lub wzmocnionej skóry, stanowi ochronê dla g³owy, jednak zwykle bez os³aniania twarzy i karku. Zazwyczaj jest równie¿ wyposa¿ony w ochronê nosa.
+
+PARAMETRY:
+
+Specjalne:
+– Chroni przed trafieniami krytycznymi
+
+Waga: 2~
+@51 = ~Jak sugeruje jego nazwa, he³m ochrony umys³u chroni nosz¹c¹ go osobê przed wszystkimi próbami manipulowania jej emocjami. W ramach zachowania ostro¿noœci, niektóre grupy najemników wyposa¿aj¹ swoich ludzi w he³my tego typu, aby zapobiec zak³óceniu wykonywanych przez nich obowi¹zków przez zewnêtrzne wp³ywy.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków:
+– Prawdziwe widzenie, trzy razy dziennie
+
+Specjalne:
+– Niewra¿liwoœæ na czary umys³u
+– Chroni przed trafieniami krytycznymi
+
+Waga: 4~
+@52 = ~Cia³o Locindy~
+@53 = ~To jest cia³o Locindy, które powinno zostaæ szybko zabrane do œwi¹tyni w Garrotten.~
+@54 = ~To brakuj¹ce wyposa¿enie z magazynu. Dwa miecze, tarcza, kilka worków m¹ki i cukru (zapaskudzonego przez szczury) i kawa³ek fio³koworó¿owego jedwabiu.~
+@55 = ~List od Qualtona~
+@56 = ~To jest list od opata Qualtona. NajwyraŸniej chce on naj¹æ Tellisha, aby zabi³ barona i jego ¿onê, Bryzê. Wspomina tak¿e, ¿e chce, aby sta³o siê to tak szybko, jak to tylko mo¿liwe.~
+@57 = ~Œwiêty symbol Osprem~
+@58 = ~To jest œwiêty symbol bogini Osprem. Z³oty amulet zawiera malunek z wielorybem. Wieloryb powinien mieæ czerwone rubinowe oko. Ten jednak owego kamienia nie posiada.~
+@59 = ~Ksiêga czarów Pelltara~
+@60 = ~To jest ksiêga czarów Pelltara. Zawarte s¹ w niej wszystkie jego czary.
+
+W tym mocnym pojemniku mo¿na umieœciæ tuziny zwojów, zabezpieczaj¹c je w ten sposób przed ogniem, deszczem i piorunami – czyli najczêstszymi zagro¿eniami, jakich mo¿e spodziewaæ siê czarodziej szukaj¹cy przygód.~
+@61 = ~Struna~
+@62 = ~Jest to struna z lutni znaleziona przy ciele barona Grellusa. Jest z³ota i zdaje siê lekko promieniowaæ magi¹.~
+@63 = ~Rubin~
+@64 = ~Ten ma³y rubin zosta³ znaleziony przy ciele barona Grellusa. S¹dz¹c po wypowiedziach licznych œwiadków, Najwy¿szy Kap³an Harper ze œwi¹tyni Osprem zdaje siê nosiæ amulet z takimi rubinami.~
+@65 = ~Guzik z czerwonej skóry~
+@66 = ~Ten guzik z czerwonej skóry zosta³ znaleziony w rêku martwego barona Grellusa. Nawi¹zuj¹c do wypowiedzi œwiadków, Abraham, w³aœciciel gospody w Garrotten, nosi podobne guziki.~
+@67 = ~Dokumenty Arrness~
+@68 = ~Pani Burmistrz Garrotten, Arrness, zdaje siê z przesadn¹ precyzj¹ opisywaæ ka¿dy szczegó³ dotycz¹cy gildii zabójców. Mo¿na tu znaleŸæ wszelkie zapiski dotycz¹ce najmowanych przezeñ szpiegów i zabójców. Nietrudno równie¿ dostrzec informacje o wszystkich zleceniach na terenie miasta. Wydaje siê, ¿e gildia odnosi³a niema³e sukcesy w zbieraniu informacji, szpiegostwie i zabójstwach.
+
+Znajduje siê tutaj tak¿e osobisty pamiêtnik Arrness. Przegl¹daj¹c go, dowiadujesz siê, ¿e zamierza obj¹æ panowanie nad Brodem Resten jako nowa Baronowa, kiedy ju¿ usunie siê obecnych w³adców. Tellish zosta³ przez kogoœ wynajêty do pomocy w tych planach. Nic jednak nie wskazuje na to¿samoœæ tej osoby.~
+@69 = ~Dziennik Syriusza~
+@70 = ~To jest dziennik Syriusza.
+
+Przegl¹daj¹c dziennik, natkn¹³eœ siê na wzmiankê o tym, ¿e on i jakiœ nekromanta zostali najêci przez elfickich w³adców Wysp Lendore. Ich misja polega³a na szerzeniu chaosu wœród ostatnich osad ludzkich, tak aby w³adcy ³atwo mogli przej¹æ nad nimi kontrolê. D³oñ Chwa³y zosta³a stworzona, aby pomóc w z³odziejstwie. Wygl¹da na to, ¿e Syriusz odkry³, i¿ nekromanta okrada ich ze skarbów, wiêc pozby³ siê go. Nastêpnie przeprowadzi³ siê do latarni, aby byæ bli¿ej miasta. Pod koniec dziennika czytasz, ¿e ty i twoja dru¿yna stanowicie dla niego zagro¿enie. Dlatego opracowywa³ ró¿nego rodzaju rozwi¹zania, by wszystko wskazywa³o na was.~ ~To jest dziennik Syriusza.
+
+Przegl¹daj¹c dziennik, natknê³aœ siê na wzmiankê o tym, ¿e on i jakiœ nekromanta zostali najêci przez elfickich w³adców Wysp Lendore. Ich misja polega³a na szerzeniu chaosu wœród ostatnich osad ludzkich, tak aby w³adcy ³atwo mogli przej¹æ nad nimi kontrolê. D³oñ Chwa³y zosta³a stworzona, aby pomóc w z³odziejstwie. Wygl¹da na to, ¿e Syriusz odkry³, i¿ nekromanta okrada ich ze skarbów, wiêc pozby³ siê go. Nastêpnie przeprowadzi³ siê do latarni, aby byæ bli¿ej miasta. Pod koniec dziennika czytasz, ¿e ty i twoja dru¿yna stanowicie dla niego zagro¿enie. Dlatego opracowywa³ ró¿nego rodzaju rozwi¹zania, by wszystko wskazywa³o na was.~
+
+@71 = ~Ninja-to +2, +6 przeciw praworz¹dnym dobrym~
+@72 = ~To z³owrogie ostrze zosta³o stworzone przez Yakuzê tylko w jednym celu: aby eliminowaæ paladynów, porz¹dnych ludzi i innych, którzy oœmiel¹ siê wejœæ im w drogê.
+
+PARAMETRY:
+
+Specjalne:
+– Przy ka¿dym trafieniu zabija postacie praworz¹dne dobre (bez rzutu obronnego)
+
+Obra¿enia: 1k8 +2
+TraK0: +2, +6 przeciw praworz¹dnym dobrym
+Typ obra¿eñ: sieczne
+OpóŸnienie: 0
+Rodzaj bieg³oœci: sejmitar/wakizashi/ninja-to
+Typ broni: 1-rêczna
+
+Wymagania:
+– Si³a: 6
+
+Waga: 1~
+@73 = ~Dziennik Telvara~
+@74 = ~Ten dziennik zawiera masê zapisków Telvara na temat prowadzonych przez niego obserwacji. Jest te¿ trochê informacji dotycz¹cych mikstur, które tworzy³. Pod sam koniec dziennika Telvar wspomina wspó³pracê z kimœ o tajemniczym imieniu „Upiór”. Nie wspomina nic wiêcej, poza tym ¿e „Upiór” w³ada nieumar³ymi w twierdzy. Wygl¹da na to, ¿e on i „Upiór” planowali atak na Bród Resten.~
+@75 = ~Ksiêga czarów Telvara~
+@76 = ~To jest ksiêga czarów Telvara. Zawarte s¹ w niej wszystkie jego czary.
+
+W tym mocnym pojemniku mo¿na umieœciæ tuziny zwojów, zabezpieczaj¹c je w ten sposób przed ogniem, deszczem i piorunami – czyli najczêstszymi zagro¿eniami, jakich mo¿e spodziewaæ siê czarodziej szukaj¹cy przygód.~
+@77 = ~Ró¿d¿ka zadawania powa¿nych ran~
+@78 = ~Zazwyczaj mog¹ jej u¿ywaæ tylko kap³ani, jednak ta akurat mo¿e zostaæ u¿yta przez ka¿dego, kto nie chce za blisko podchodziæ do swej ofiary.
+
+PARAMETRY:
+
+W³aœciwoœci ³adunków:
+– Zadawanie powa¿nych ran~
+@79 = ~Ksiêga czarów X~
+@80 = ~Ta ksiêga czarów zawiera tuziny trudnych do zdobycia zwojów.
+
+W tym mocnym pojemniku mo¿na umieœciæ tuziny zwojów, zabezpieczaj¹c je w ten sposób przed ogniem, deszczem i piorunami – czyli najczêstszymi zagro¿eniami, jakich mo¿e spodziewaæ siê czarodziej szukaj¹cy przygód.~
+@81 = ~Ksiêga czarów Zahrdahla~
+@82 = ~To jest ksiêga czarów Zahrdahla. Zawarte s¹ w niej wszystkie jego czary.
+
+W tym mocnym pojemniku mo¿na umieœciæ tuziny zwojów, zabezpieczaj¹c je w ten sposób przed ogniem, deszczem i piorunami – czyli najczêstszymi zagro¿eniami, jakich mo¿e spodziewaæ siê czarodziej szukaj¹cy przygód.~
+@83 = ~Notatnik Zahrdahla~
+@84 = ~Ten notatnik zawiera informacje Zahrdahla na temat mieszkañców Brodu Resten. Wygl¹da na to, ¿e s¹ tu zapiski o dos³ownie ka¿dym mieszkañcu. Zawiera te¿ listê kilku problemów w mieœcie zwi¹zanych z bandytami, gnollami i szczurami. Zahrdahl zaznacza tak¿e, ¿e planuje odwiedziæ Wzgórze Koœci, aby zyskaæ wiêcej informacji.
+
+Ale najwa¿niejsza rzecz, jak¹ wynosisz z tej lektury, to informacje o wys³aniu go tutaj przez Ksiêcia Krotenu. Wygl¹da na to, ¿e Zahrdahl nie jest wcale zwyk³ym handlarzem przynêt¹, ale szpiegiem samego ksiêcia.
+
+Pelltar musi siê o tym dowiedzieæ.~
+@85 = ~Instalowanie nowych sklepów~
+@86 = ~Druid Almax~
+@87 = ~Zbroja Altona~
+@88 = ~Œwi¹tynia Osprem~
+@89 = ~Opactwo Phaulkona~
+@90 = ~Tawerna u Falca~
+@91 = ~Bronie Gilmiego~
+@92 = ~Dom Abrahama~
+@93 = ~Mikstury Hestala~
+@94 = ~Zbrojownia Kraka~
+@95 = ~Jubiler Ohlatta~
+@96 = ~Pelltar~
+@97 = ~Tuba na zwoje Pelltara~
+@98 = ~Sklep Perka~
+@99 = ~Sklep Pheldmana~
+@100 = ~Magiczne Ró¿noœci~
+@101 = ~Sklep Brodu Resten~
+@102 = ~Zwoje X ~
+@103 = ~Tawerna „Pod Zachodnim Wichrem”~
+@104 = ~Instalowanie nowych potworów.~
+@105 = ~Abracus~
+@106 = ~Tak, przyjacielu?~ [GENMG12]
+@107 = ~~ [VILLM05]
+@108 = ~~ [MTOWN06]
+@109 = ~Abraham~
+@110 = ~Almax~
+@111 = ~Almon~
+@112 = ~Witam.~ [GENMG08]
+@113 = ~Coœ ciê trapi?~ [GENMG11]
+@114 = ~Alton~
+@115 = ~Witam. Twa si³a jest imponuj¹ca.~ [EPRIM01]
+@116 = ~Litoœci! Miej litoœæ!~ [EPRIM08]
+@117 = ~Bêdziesz b³agaæ mnie o œmieræ, gdy z tob¹ skoñczê!~ [EPRIM05]
+@118 = ~Czego chcesz od wiernych?~ [EPRIM02]
+@119 = ~Pok³oñ siê przed bogami i b³agaj o litoœæ!~ [EPRIM03]
+@120 = ~Bogowie nie przebaczaj¹, g³upcze!~ [EPRIM04]
+@121 = ~Amos~
+@122 = ~Andrella~
+@123 = ~Armax~
+@124 = ~Pani Burmistrz Arrness~
+@125 = ~Arthur~
+@126 = ~Ascue~
+@127 = ~Hu ha ha ha ha ha.~ [OGREM01]
+@128 = ~Umrzesz za to zuchwalstwo...~ [OGREM02]
+@129 = ~Zdychaj, bydlaku!~ [OGREM04]
+@130 = ~~ [OGREM08]
+@131 = ~~ [OGREM09]
+@132 = ~Balmar~
+@133 = ~Balmorrow~
+@134 = ~Ja ¿em kopa³ go w ten pusty ³eb, ¿e a¿ zdech³. Ha ha.~ [BANDT01]
+@135 = ~Eeee, a to by³o coœ, ha ha.~ [BANDT03]
+@136 = ~Przestañ to robiæ!~ [BANDT04]
+@137 = ~Basil~
+@138 = ~Basmar~
+@139 = ~Sir Billy Bob~
+@140 = ~Deszcz na straszydle, krew na p³ugu.~
+@141 = ~Beshkar~
+@142 = ~Witaj.~ [GENFG12]
+@143 = ~Twój krzyk jest muzyk¹ dla mych uszu.~ [GENFT07]
+@144 = ~~ [FESTH05]
+@145 = ~~ [FESTH06]
+@146 = ~Bess~
+@147 = ~Bomarc~
+@148 = ~Akolita Osprem~
+@149 = ~Akolita~
+@150 = ~Akolita Phaulkona~
+@151 = ~Ch³opak~
+@152 = ~Mama zabroni³a mi rozmawiaæ z obcymi.~ [MCHIL01]
+@153 = ~~ [MCHIL05]
+@154 = ~~ [MCHIL06]
+@155 = ~ZejdŸ mi z drogi! Bo na ciebie naplujê!~
+@156 = ~~ [AMB_M34B]
+@157 = ~Napotkana osoba~
+@158 = ~Siemanko.~ [GENMG13]
+@159 = ~ZejdŸ mi z oczu! Nic dla ciebie nie zamierzam robiæ!~
+@160 = ~~ [DRUNK04]
+@161 = ~~ [DRUNK01]
+@162 = ~Ano ni mom czasu, aby z tobom gadoæ.~ [FARME01]
+@163 = ~ZejdŸ mi z oczu! Nic dla ciebie nie zamierzam robiæ!~
+@164 = ~~ [FARME05]
+@165 = ~~ [FARME06]
+@166 = ~Pracownik budowy~
+@167 = ~S³u¿¹ca~
+@168 = ~Eless~
+@169 = ~Fabio~
+@170 = ~Cichy i zabójczy - oto ca³y ja.~ [BHFAB20]
+@171 = ~Marnujê tu tylko swój talent.~ [BHFAB11]
+@172 = ~Zwinny, charyzmatyczny i szalenie przystojny!~ [BHFAB15]
+@173 = ~Marnujê tu tylko swój talent.~ [BHFAB11]
+@174 = ~Ach ci amatorzy... szkoda gadaæ.~ [BHFAB12]
+@175 = ~O, nie! Tego ju¿ za wiele.~ [BHFAB16] //[BHFAB13]
+@176 = ~Przywódca? No có¿... w koñcu jestem najlepszy.~ [BHFABB]
+@177 = ~Zmêczenie przytêpia me wyczulone zmys³y.~ [BHFABC]
+@178 = ~Ach... Mog³oby siê wreszcie coœ wydarzyæ.~ [BHFABD]
+@179 = ~Oto jest piêœæ moja, zna j¹ œwiata æwieræ. Kto j¹ ujrzy z bliska - ujrzy swoj¹ œmieræ.~ [BHFABA]
+@180 = ~Na nic p³acze, na nic jêki - zaraz zginiesz z mojej rêki.~ [BHFAB9]
+@181 = ~Rzek³ raz lisek do zaj¹ca... GIÑ DURNIU!~ [BHFAB8]
+@182 = ~Twe cia³o i dusza póty razem ¿yj¹, póki siê twa g³owa nie po¿egna z szyj¹.~ [BHFAB10]
+@183 = ~Cichy i zabójczy - oto ca³y ja.~ [BHFAB20] //[BHFAB19]
+@184 = ~Ach!~ [BHFABL]
+@185 = ~Hnnuhhhh...~ [BHFABM]
+@186 = ~I na co zda³ siê mój spryt?! To boli!~ [BHFABE]
+@187 = ~Ach, las, a wraz z nim wiele prywatnoœci. Gdybym tylko mia³ panienkê do towarzystwa...~ // [BHFABN]
+@188 = ~Drogie Panie, proszê, ustawiamy siê w kolejce.~ // [BHFABO]
+@189 = ~Ach, raczej nie ma sensu przemawiaæ tu z akcentem...~ // [BHFABP]
+@190 = ~Tylko w s³oñca promieniach mo¿na zobaczyæ prawdziwe piêkno mej twarzy.~ // [BHFABQ]
+@191 = ~*nuci sobie*~ // [BHFABR]
+@192 = ~S³ucham?~ [BHFABG]
+@193 = ~Trzeba coœ zrobiæ jak nale¿y?~ [BHFABF]
+@194 = ~Nie mam sobie równych.~ [BHFABH]
+@195 = ~Ach, a wiêc potrzebujesz prawdziwego mistrza?~ [BHFABX]
+@196 = ~Moje wyczulone zmys³y s¹ do twojej dyspozycji.~ [BHFAB0]
+@197 = ~Mê¿ny, waleczny... i jak¿e skuteczny!~ [BHFABT]
+@198 = ~To dla mnie pestka.~ [BHFABI]
+@199 = ~To nie bêdzie trudne.~ [BHFABJ]
+@200 = ~Tak, to zadanie godne mojego kunsztu.~ [BHFABK]
+@201 = ~Nie dziwiê siê, ¿e wybierasz w³aœnie mnie.~ [BHFABY]
+@202 = ~Œwietnie.~ [BHFABU]
+@203 = ~Oczywiœcie.~ [BHFAB_]
+@204 = ~Có¿, prze¿yj¹ tylko najlepsi.~ [BHFABW]
+@205 = ~To nie bêdzie trudne.~ [BHFABJ] // [BHFABV]
+@206 = ~Szepcz¹ca œmieræ.~ [BHFAB1]
+@207 = ~O, nie! Tego ju¿ za wiele.~ [BHFAB16] // [BHFABZ]
+@208 = ~Marnujê tu tylko swój talent.~ [BHFAB11] // [BHFAB2]
+@209 = ~Ach ci amatorzy... szkoda gadaæ.~ [BHFAB12] // [BHFAB3]
+@210 = ~To dla mnie pestka.~ [BHFABI] // [BHFAB4]
+@211 = ~Fabio, s³ynny bard (za jakiego siê uwa¿a), wygl¹da, jakby zwiedzi³ ju¿ ca³y œwiat. Podró¿owa³ przez liczne krainy z ró¿nymi zespo³ami, ale... Niestety nic z tego, co plecie, nie jest pewne, i mog³o siê wcale nie zdarzyæ. Jedynym pewnikiem jest to, ¿e ma bzika na punkcie kobiet. Nie potrafi prowadziæ rozmowy bez rozgl¹dania siê za niewiastami w pobli¿u. Uwa¿a siê za kobieciarza, ale w rzeczywistoœci potrafi wyprowadziæ z równowagi ka¿d¹ z nich w ci¹gu kilku sekund. Uwielbia wymawiaæ s³owa z ró¿nymi akcentami, z nadziej¹ na poderwanie jakiejœ przechodz¹cej dziewoi. Oby jego srebrny ale ciêty je¿yk nigdy nie sprowadzi³ na ciebie powa¿niejszych k³opotów.~
+@212 = ~Bryza~
+@213 = ~Falco~
+@214 = ~Falpir~
+@215 = ~Felwin~
+@216 = ~Bez w¹tpienia wolê tereny leœne, ale w tych czasach trzeba siê umieæ dostosowaæ.~ [FELFF02]
+@217 = ~~ [FELFF05]
+@218 = ~~ [FELFF06]
+@219 = ~Dzieñ dobry i witaj.~ [FELFF01]
+@220 = ~Ognisty olbrzym~
+@221 = ~Fliban~
+@222 = ~Gap~
+@223 = ~Gellius~
+@224 = ~Gelmark~
+@225 = ~Witam w moich skromnych progach.~ [STORE01]
+@226 = ~~ [STORE05]
+@227 = ~~ [STORE06]
+@228 = ~Klient ma zawsze racjê.~ [STORE03]
+@229 = ~Gelpas~
+@230 = ~Gilmi~
+@231 = ~Glami~
+@232 = ~Przykro mi, przyjacielu, ale jesteœ umówiony z kimœ z do³u.~ [GENMT05]
+@233 = ~Mów, mów!~ [GENMG09]
+@234 = ~Golem~
+@235 = ~Gorharg~
+@236 = ~Grecko~
+@237 = ~Baron Grellus~
+@238 = ~Gristla~
+@239 = ~Szkielet~
+@240 = ~~ [GUARR05]
+@241 = ~~ [GUARR06]
+@242 = ~Witaj.~ [GENMG14]
+@243 = ~Masz tu ju¿ wystarczaj¹co z³¹ reputacjê! Wynoœ siê!~
+@244 = ~~ [GUARR01]
+@245 = ~Stra¿nik~
+@246 = ~Zabójca-adept~
+@247 = ~Haki~
+@248 = ~Harmin~
+@249 = ~Harper~
+@250 = ~Hestal~
+@251 = ~Ej, przyjacielu! Dobrze spotkaæ takiego zacnego ch³opa jak ty.~ [MANLC01]
+@252 = ~~ [MANLC03]
+@253 = ~~ [MANLC04]
+@254 = ~Hoirag~
+@255 = ~Holga~
+@256 = ~Krak~
+@257 = ~~ [ORCAXE01]
+@258 = ~~ [ORCAXE03]
+@259 = ~~ [ORCAXE04]
+@260 = ~~ [ORCAXE08]
+@261 = ~~ [ORCAXE10]
+@262 = ~~ [ORCAXE02]
+@263 = ~Krellus~
+@264 = ~Jaszczurocz³ek~
+@265 = ~Król jaszczuroludzi~
+@266 = ~Szaman jaszczuroludzi~
+@267 = ~Locinda~
+@268 = ~Lothar~
+@269 = ~Lydia~
+@270 = ~Martin~
+@271 = ~Nie zadzieraj z natur¹, bo siê tob¹ zajmê.~ [DRUID02]
+@272 = ~~ [DRUID05]
+@273 = ~~ [DRUID06]
+@274 = ~Zwracanie uwagi na swe czyny w tej kniei dobrym dla was bêdzie.~ [DRUID01]
+@275 = ~Cywilizacja jest daleko st¹d, mieszczuchu.~ [DRUID03]
+@276 = ~Marvin~
+@277 = ~Ogr~
+@278 = ~Ja zgnieœæ, zgnieœæ na miazga!~ [OGREE03]
+@279 = ~Ja zmia¿d¿yæ twoja pysk.~ [OGREE04]
+@280 = ~~ [OGREE08]
+@281 = ~~ [OGREE09]
+@282 = ~Ja zgnieœæ.~ [OGREE01]
+@283 = ~~ [OGREE02]
+@284 = ~~ [OGREE10]
+@285 = ~Ork stra¿nik~
+@286 = ~Ohlatta~
+@287 = ~Ork porucznik~
+@288 = ~Ork~
+@289 = ~Ork dowódca~
+@290 = ~Oskar~
+@291 = ~Perk~
+@292 = ~Czego ci trzeba?~ [GENMG10]
+@293 = ~Philmar~
+@294 = ~Phyllis~
+@295 = ~Priska~
+@296 = ~Qualton~
+@297 = ~~ [KELDT03]
+@298 = ~~ [KELDT04]
+@299 = ~Nie dotykaj mnie. Jeszcze siê czymœ zara¿ê.~ [KELDT02]
+@300 = ~Quenex~
+@301 = ~Wielki szczur~
+@302 = ~Ravella~
+@303 = ~Po tym, co zrobiliœcie, nie odezwê siê do was ani s³owem!~
+@304 = ~~ [FTOWN05]
+@305 = ~~ [FTOWN06]
+@306 = ~~ [GENFG12]
+@307 = ~Relba~
+@308 = ~Rogan~
+@309 = ~Witaj, przyjacielu.~ [GENMG06]
+@310 = ~Sangster~
+@311 = ~Czy mo¿emy ci zabraæ chwilkê?~ [MAREK01]
+@312 = ~Moje ostrze nosi twe imiê.~ [GENMT03]
+@313 = ~~ [MAREK03]
+@314 = ~~ [MAREK04]
+@315 = ~G³upcy. Nigdy nie dowiedz¹ siê, czym oberwali.~ [MAREK02]
+@316 = ~Selmo~
+@317 = ~Najemnik~
+@318 = ~Shargrailar~
+@319 = ~Dr¿yj przed m¹ potêg¹!~ [DAVEO06]
+@320 = ~Twoje wysi³ki na nic siê nie zdadz¹!~ [DAVEO05]
+@321 = ~Zdychajcie, bezczelne szczeniaki!~ [DAVEO03]
+@322 = ~Ach ha ha ha ha ha!~ [DAVEO04]
+@323 = ~Syriusz~
+@324 = ~Smyth~
+@325 = ~Kopeæ~
+@326 = ~~ [AMB_E44A]
+@327 = ~~ [AMB_E44D]
+@328 = ~Miau~ [AMB_E44A]
+@329 = ~Miau~ [AMB_E44D]
+@330 = ~Pheldman~
+@331 = ~Nieznany napastnik~
+@332 = ~Tellish~
+@333 = ~Telvar~
+@334 = ~Daruj sobie te daremne sztuczki. S¹ niczym wobec mojej magii!~ [DAVEO07]
+@335 = ~~ [DAVEO08]
+@336 = ~~ [DAVEO09]
+@337 = ~Wiêc wielcy poszukiwacze przygód znaleŸli swoj¹ drogê do mego legowiska.~ [DAVEO01]
+@338 = ~£otrzyk~
+@339 = ~Tolvar~
+@340 = ~Dziewka z gospody~
+@341 = ~Statua~
+@342 = ~Volcifar~
+@343 = ~Pies stra¿niczy~
+@344 = ~~ [WADOG03]
+@345 = ~~ [WADOG04]
+@346 = ~~ [WADOG05]
+@347 = ~~ [WADOG06]
+@348 = ~~ [WADOG08]
+@349 = ~~ [WADOG09]
+@350 = ~~ [WADOG01]
+@351 = ~~ [WADOG02]
+@352 = ~Obserwator~
+@353 = ~Welcar~
+@354 = ~Wilbur~
+@355 = ~Wilfong~
+@356 = ~Willis~
+@357 = ~Upiór~
+@358 = ~Yalta~
+@359 = ~Zahrdahl~
+@360 = ~Zelmar~
+@361 = ~Kompilowanie nowych plików~
+@362 = ~Kompilowanie dialogów~
+@363 = ~Instalowanie nowych lokacji~
+@364 = ~Tutu zainstalowane, instalowanie plików Tutu ~
+@365 = ~Zamek Resten~
+@366 = ~Koszary~
+@367 = ~Magiczne Ró¿noœci~
+@368 = ~Zbroje, Bronie, Tarcze~
+@369 = ~Donoœne kroki stra¿ników Brodu Resten budz¹ ciê z drzemki.~
+@370 = ~£yse wzgórze~
+@371 = ~Bród Resten~
+@372 = ~Plebania~
+@373 = ~Na po³udnie do Garrotten~
+@374 = ~Widzisz ma³y tunel. By³ doskonale ukryty i nie wygl¹da, jakby by³ u¿ywany. Coœ blokujê ci drogê do wejœcia.~
+@375 = ~Ktoœ wykopa³ tunel pod ogrodzeniem.~
+@376 = ~To musi byæ drzewo, na którym wieszano ludzi. Z ogromnych ga³êzi zwisa kilka starych lin.~
+@377 = ~Trójszczyt~
+@378 = ~Têdy dojdziesz z powrotem do o³tarza. Mo¿esz zakryæ schody, aby nikt nie wiedzia³, ¿e ktoœ schodzi³ na dó³.~
+@379 = ~W tych koszarach na pewno wybuch³ kiedyœ po¿ar. Wiêkszoœæ dachu jest doszczêtnie spalona.~
+@380 = ~Dom wygl¹da na opuszczony. Drzwi s¹ zaroœniête pn¹czami i krzakami.~
+@381 = ~£ó¿ko, stó³ i reszta mebli jest zbutwia³a i wygl¹da, jakby mia³a siê zaraz rozlecieæ.~
+@382 = ~Zardzewia³y sztylet wbity w tarczê do æwiczeñ.~
+@383 = ~Ten tunel jest tak ma³y, ¿e zmieszcz¹ siê tu jedynie szczury. To têdy wydostawa³y siê z jaskiñ.~
+@384 = ~S¹dz¹c po szcz¹tkach, móg³ to byæ z³odziej. Poza koœæmi, ciemnym ubraniem i z³amanym wytrychem nie ma tu nic ciekawego.~
+@385 = ~Baron Brodu Resten~
+@386 = ~Wie¿a Pelltara~
+@387 = ~Wyjœcie~
+@388 = ~Tu le¿y Joe, który zwyk³ mawiaæ: „Ten mod mnie wykoñczy!”~
+@389 = ~Wygl¹da to na œwie¿y grób.~
+@390 = ~Jest tutaj ma³y tunel prowadz¹cy w dó³.~
+@391 = ~Ten szkielet jest jeszcze œwie¿y. Pozosta³oœci ciemnych szat sugeruj¹, ¿e to zw³oki czarodzieja.~
+@392 = ~Chyba ktoœ przebudowywa³ tê katapultê. Kilka belek zosta³o wymienionych.~
+@393 = ~Zauwa¿asz, ¿e okolica jest ca³kowicie pozbawiona roœlinnoœci.~
+@394 = ~Wygl¹da to na ma³y, niedawno opuszczony fort. Lada moment siê zawali.~
+@395 = ~Odludny las~
+@396 = ~Wyjœcie z piwnicy~
+@397 = ~Wyjœcie na powierzchniê~
+@398 = ~Na pó³noc od Brodu Resten~
+@399 = ~Na wschód – Bród Resten~
+@400 = ~Wzgórze koœci~
+@401 = ~Odetchnij na chwilê i oddaj siê modlitwie w mej œwi¹tyni! Bóstwa mórz na pewno ci to wynagrodz¹.~
+@402 = ~Statua Osprem, bogini rybaków i ¿eglarzy.~
+@403 = ~Naprzód pójdŸ ku morzu, wejdŸ na statek, by otrzymaæ dary. Potwory ich nakarm lub wyrwij je wodzie. To jest skarb mórz!~
+@404 = ~Statua Xerbo, boga morza~
+@405 = ~Teatr Mistycznych Obchodów ~
+@406 = ~Donoœne kroki stra¿ników Brodu Resten budz¹ ciê z drzemki.~
+@407 = ~Do Brodu Resten~
+@408 = ~Do zamku~
+@409 = ~Pó³nocna czêœæ miasta~
+@410 = ~Po³udniowa czêœæ miasta ~
+@411 = ~Te dwie ma³e dziury w œcianie s³u¿y³y zapewne jako punkt obserwacyjny dla kogoœ ciekawskiego. Bez problemu mo¿na ogl¹daæ nastêpny pokój.~
+@412 = ~Na œcianie znajduj¹ siê przyrz¹dy ogrodnicze i zabrudzone ubrania.~
+@413 = ~Jest to statua bogini Osprem.~
+@414 = ~Na pó³kach widaæ ksi¹¿ki o tematyce religijnej i teologicznej.~
+@415 = ~W tych beczkach znajdujesz mnóstwo broni i narzêdzi. Niestety wiêkszoœæ z nich jest zardzewia³a i nie nadaje siê do u¿ytku.~
+@416 = ~Te grube, puszyste dywany zosta³y zwiniête dla ³atwego przechowywania.~
+@417 = ~Zwisa tu rz¹d latarni. S¹dz¹c po tonach kurzu, s¹ tu od bardzo dawna.~
+@418 = ~Na tym drewnianym stojaku zawieszono egzotycznie wygl¹daj¹ce ubranie. Wygl¹da to na strój z³o¿ony z jedwabnego kubraka z kwiecistymi ozdobami i pasuj¹cego turbanu.~
+@419 = ~Niew¹tpliwie s¹ to kiepskiej jakoœci, marnie wykonane skórzane sakwy. Szew jest luŸny i chaotyczny i bez w¹tpienia nie nadaj¹ siê one do przechowywania wiêcej ni¿ kilku monet.~
+@420 = ~Na ca³ej d³ugoœci lady stoi zbiór wyczyszczonych do po³ysku waz i lamp naftowych.~
+@421 = ~Na tych pó³kach znajduj¹ siê przeró¿ne przedmioty, poczynaj¹c od ksi¹¿ek i pergaminów, przez ubrania, po jedzenie i przybory kuchenne. S¹ one jednak niewiele warte.~
+@422 = ~Nie wkraczaj z moc¹ broni w drzwi fortecy albo ciê unicestwiê.~
+@423 = ~To jest statua Korda, boga wojny.~
+@424 = ~Te schody zawali³y siê dawno temu, uniemo¿liwiaj¹c przedostanie siê do dalszej czêœci wie¿y. Ich naprawa nie zosta³a jeszcze ukoñczona.~
+@425 = ~To zardzewia³e ustrojstwo wygl¹da na dzia³aj¹ce jeszcze organy.~
+@426 = ~Ta czêœæ wie¿y zapad³a siê, pozostawiaj¹c spory otwór w pod³odze.~
+@427 = ~Na tym stole znajduje siê mnóstwo narzêdzi do otwierania zamków.~
+@428 = ~Na tym stole znajduje siê ca³e mnóstwo narzêdzi tortur. Wiêkszoœæ wygl¹da na czêsto u¿ywane.~
+@429 = ~Ten korytarz siê zawali³.~
+@430 = ~Widzisz wielkie wejœcie do jaskini, ale nie sposób jest zejœæ têdy. Mo¿e jest inne wejœcie?~
+@431 = ~Wejœcie do jaskini~
+@432 = ~Ta droga prowadzi do jeziora.~
+@433 = ~Na pó³noc – Garrotten~
+@434 = ~Jakieœ orcze bazgro³y sprawiaj¹, ¿e ten znak jest ca³kowicie nieczytelny.~
+@435 = ~BGT-Weidu zainstalowane, instalowanie plików BGT~
+@436 = ~Aktualizacja plików gry~
+@437 = ~Zainstalowaæ nowe lokacje? Trzeba to wreszcie zrobiæ!~
+
+@501 = ~Ta postaæ jest aktualnie na poziomie zerowym. Awansuj j¹, by wybraæ jej pocz¹tkowe bieg³oœci i umiejêtnoœci. (Do tego czasu iloœæ ich punktów ¿ycia, jak i ekwipunek mog¹ byæ nieco dziwne; nie przejmuj siê tym. Gdy tylko podniesiesz j¹ na wy¿szy poziom, bêdzie mog³a zdobyæ wiêcej umiejêtnoœci (w zale¿noœci od twojego doœwiadczenia)).~
+
+@750 = ~Doœwiadczony przywódca zbójców~
